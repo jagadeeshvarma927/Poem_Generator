@@ -1,14 +1,14 @@
-pandas==2.0.3          # For reading/writing Excel files
-openpyxl==3.1.2        # Excel file support for pandas
-google-generativeai==0.3.2  # Google Generative AI API for text and image generation
-pillow==10.0.0         # Image processing (used with reportlab for PDFs)
-reportlab==4.0.4       # PDF generation
-pyyaml==6.0.1          # YAML configuration file parsing
-python-dotenv==1.0.0   # Loading environment variables from .env file
-streamlit==1.28.0
-streamlit-option-menu==0.3.6
-PyPDF2==3.0.1
-python-pptx==0.6.21
+pandas        # For reading/writing Excel files
+openpyxl        # Excel file support for pandas
+google-generativeai  # Google Generative AI API for text and image generation
+pillow         # Image processing (used with reportlab for PDFs)
+reportlab      # PDF generation
+pyyaml         # YAML configuration file parsing
+python-dotenv  # Loading environment variables from .env file
+streamlit     # Streamlit for web app framework
+streamlit-option-menu  # Streamlit component for sidebar menu
+PyPDF2        # PDF manipulation
+python_pptx  # PowerPoint file manipulation
 hugging_face-hub # For accessing Hugging Face models
 langchain
 langchain_groq
