@@ -9,6 +9,6 @@ streamlit     # Streamlit for web app framework
 streamlit-option-menu  # Streamlit component for sidebar menu
 PyPDF2        # PDF manipulation
 python_pptx  # PowerPoint file manipulation
-hugging_face-hub # For accessing Hugging Face models
+hugging_face_hub # For accessing Hugging Face models
 langchain
 langchain_groq
